@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Classroom Timetable</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 Virtual Classroom Timetable</h1>
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <table id="timetable">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>9-10</th>
+        <th>10-11</th>
+        <th>11-12</th>
+        <th>12-1</th>
+        <th>1-2</th>
+        <th>2-3</th>
+        <th>3-4</th>
+        <th>4-5</th>
+        <th>5-6</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="Science">Science</td>
+        <td class="subject" data-subject="English">English</td>
+        <td class="subject" data-subject="History">History</td>
+        <td class="subject" data-subject="Break">Lunch</td>
+        <td class="subject" data-subject="Computer">Computer</td>
+        <td class="subject" data-subject="Sports">Sports</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="Science">Science</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td class="subject" data-subject="Science">Science</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="Computer">Computer</td>
+        <td class="subject" data-subject="English">English</td>
+        <td class="subject" data-subject="Break">Lunch</td>
+        <td class="subject" data-subject="History">History</td>
+        <td class="subject" data-subject="Sports">Sports</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="English">English</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td class="subject" data-subject="Computer">Computer</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="Science">Science</td>
+        <td class="subject" data-subject="History">History</td>
+        <td class="subject" data-subject="Break">Lunch</td>
+        <td class="subject" data-subject="English">English</td>
+        <td class="subject" data-subject="Sports">Sports</td>
+        <td class="subject" data-subject="Science">Science</td>
+        <td class="subject" data-subject="Computer">Computer</td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td class="subject" data-subject="English">English</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="Science">Science</td>
+        <td class="subject" data-subject="Computer">Computer</td>
+        <td class="subject" data-subject="Break">Lunch</td>
+        <td class="subject" data-subject="History">History</td>
+        <td class="subject" data-subject="Sports">Sports</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="English">English</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td class="subject" data-subject="Science">Science</td>
+        <td class="subject" data-subject="Computer">Computer</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="English">English</td>
+        <td class="subject" data-subject="Break">Lunch</td>
+        <td class="subject" data-subject="History">History</td>
+        <td class="subject" data-subject="Sports">Sports</td>
+        <td class="subject" data-subject="Science">Science</td>
+        <td class="subject" data-subject="Math">Math</td>
+      </tr>
+      <tr>
+        <td>Saturday</td>
+        <td class="subject" data-subject="Math">Math</td>
+        <td class="subject" data-subject="Science">Science</td>
+        <td class="subject" data-subject="Computer">Computer</td>
+        <td class="subject" data-subject="English">English</td>
+        <td class="subject" data-subject="Break">Lunch</td>
+        <td class="subject" data-subject="Sports">Sports</td>
+        <td class="subject" data-subject="History">History</td>
+        <td class="subject" data-subject="English">English</td>
+        <td class="subject" data-subject="Math">Math</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Popup Modal -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span id="closeBtn">&times;</span>
+      <h2 id="subjectName"></h2>
+      <p><strong>Teacher:</strong> <span id="teacher"></span></p>
+      <p><strong>Time:</strong> <span id="time"></span></p>
+      <p><strong>Room:</strong> <span id="room"></span></p>
+      <a id="link" href="#" target="_blank">Join Class</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
